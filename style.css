@@ -104,12 +104,10 @@ nav a:hover {
   align-items: center;
   text-align: center;
   padding: 120px 24px 80px;
-  /* Byt ut 'hero-bg.jpg' mot din fågel-/vattenbild i samma mapp */
   background: linear-gradient(rgba(20, 25, 30, 0.3), rgba(20, 25, 30, 0.4)),
-              url('hero-bg.jpg') center/cover no-repeat;
+              url('hero-bg.jpg.JPG') center/cover no-repeat;
   background-color: #3f464d;
   color: var(--text-light);
-}
 
 .hero h1 {
   font-family: 'Archivo Black', sans-serif;
