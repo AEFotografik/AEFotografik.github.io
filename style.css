@@ -103,7 +103,7 @@ nav a:hover {
   text-align: center;
   padding: 120px 24px 80px;
   background: linear-gradient(rgba(20, 25, 30, 0.3), rgba(20, 25, 30, 0.4)),
-              url('hero-bg.jpg') center/cover no-repeat;
+              url('hero-bg.JPG') center/cover no-repeat;
   background-color: #3f464d;
   color: var(--text-light);
 }
