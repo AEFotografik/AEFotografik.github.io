@@ -152,6 +152,22 @@ nav a:hover {
   transform: translateY(-2px);
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
 }
+.hero h1 {
+  font-family: 'Archivo Black', sans-serif;
+  font-size: clamp(3rem, 7.5vw, 6rem);
+  line-height: 1.02;
+  text-transform: uppercase;
+  letter-spacing: -0.01em;
+  max-width: 960px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: clamp(1.05rem, 1.8vw, 1.35rem);
+  font-weight: 500;
+  margin-bottom: 12px;
+  opacity: 0.95;
+}
 .about-section {
   background-color: var(--bg-light);
   padding: 50px 48px 100px;
