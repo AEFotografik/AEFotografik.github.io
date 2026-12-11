@@ -587,35 +587,40 @@ nav a.active {
 
 footer {
   background: var(--bg-light);
-  padding: 65px 8%;
+  padding: 65px 7%;
   display: flex;
   flex-direction: column;
   align-items: flex-start;
   gap: 22px;
 }
 
-footer .footer-logo {
+.footer-logo {
   color: var(--text-dark);
+  text-decoration: none;
 }
 
 .footer-email {
   font-family: 'Archivo Black', sans-serif;
   font-size: clamp(1.3rem, 4vw, 3rem);
+  color: var(--text-dark);
   text-decoration: none;
-  letter-spacing: -.02em;
 }
 
 .footer-ig {
-  text-decoration: none;
-  font-size: .75rem;
-  font-weight: 800;
-  letter-spacing: .1em;
+  display: inline-flex;
+  color: var(--text-dark);
+  transition: transform .2s, opacity .2s;
+}
+
+.footer-ig:hover {
+  transform: translateY(-3px);
+  opacity: .6;
 }
 
 footer p {
-  margin-top: 35px;
+  margin-top: 30px;
   font-size: .65rem;
-  color: var(--muted);
+  color: #777;
   letter-spacing: .08em;
 }
 
