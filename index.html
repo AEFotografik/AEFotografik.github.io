@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="sv">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AE Fotografik – foto, video, drönare, sociala medier och hemsidor. Tryck på den kategori du är intresserad av.">
+  <title>AE Fotografik – Foto, video, sociala medier &amp; hemsidor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top">AE FOTOGRAFIK<span>Enskild firma</span></a>
+    <nav class="nav" aria-label="Huvudmeny">
+      <a href="#tjanster">Tjänster</a>
+      <a href="#bildspel">Bildspråk</a>
+      <a class="nav-cta" href="#formular">Gå till formulär</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <video class="hero-video" autoplay muted loop playsinline poster="assets/gtr-poster.png">
+        <source src="assets/gtr-drone.mp4" type="video/mp4">
+      </video>
+      <div class="hero-scrim"></div>
+      <div class="hero-inner reveal">
+        <p class="eyebrow">AE FOTOGRAFIK</p>
+        <h1>Bild, rörelse och webb utan onödigt brus.</h1>
+        <p class="lead">Jag filmar på plats så du ser materialet innan du väljer vad du vill köpa – och bygger hemsidor som håller över tid.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#tjanster">Utforska tjänster</a>
+          <a class="btn btn-ghost" href="#formular">Skicka förfrågan</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tjanster">
+      <div class="services-head reveal">
+        <div>
+          <p class="eyebrow">TJÄNSTER</p>
+          <h2>Vad behöver du hjälp med?</h2>
+        </div>
+        <p class="tap-hint">Tryck på den huvudrubrik du är intresserad av för att fälla ut innehållet.</p>
+      </div>
+
+      <div class="accordion-list">
+        <article class="acc-item reveal" data-service="Foto/video">
+          <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="panel-foto">
+            <span class="acc-title">Foto/video</span>
+            <span class="acc-state">Visa</span>
+          </button>
+          <div class="acc-panel" id="panel-foto">
+            <ul class="sub-list">
+              <li>Foto/video</li>
+              <li>Drönarfoto/-video</li>
+              <li>Trendiga kortformatvideos</li>
+              <li>Reklamfilm</li>
+            </ul>
+            <div class="acc-footer">
+              <span>Intresserad av foto eller film?</span>
+              <a class="btn btn-primary btn-sm select-service" data-value="Foto/video" href="#formular">Gå till formuläret</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="acc-item reveal" data-service="Sociala Medier">
+          <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="panel-some">
+            <span class="acc-title">Sociala Medier</span>
+            <span class="acc-state">Visa</span>
+          </button>
+          <div class="acc-panel" id="panel-some">
+            <ul class="sub-list">
+              <li>Social mediehantering med överenskommet antal inlägg i månaden</li>
+            </ul>
+            <div class="acc-footer">
+              <span>Vill du ha jämn närvaro utan att sköta allt själv?</span>
+              <a class="btn btn-primary btn-sm select-service" data-value="Sociala Medier" href="#formular">Gå till formuläret</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="acc-item reveal" data-service="Websidor">
+          <button class="acc-trigger" type="button" aria-expanded="false" aria-controls="panel-webb">
+            <span class="acc-title">Websidor</span>
+            <span class="acc-state">Visa</span>
+          </button>
+          <div class="acc-panel" id="panel-webb">
+            <ul class="sub-list">
+              <li>Statisk hemsida</li>
+              <li>Dynamisk hemsida</li>
+              <li>Underhåll av hemsida</li>
+              <li>Småtjanster som att koppla domän, DNS, SSL och kontaktknappar</li>
+            </ul>
+            <div class="acc-footer">
+              <span>Behöver du ny sida eller hjälp med domänen?</span>
+              <a class="btn btn-primary btn-sm select-service" data-value="Websidor" href="#formular">Gå till formuläret</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="bildspel">
+      <div class="snake-feature reveal">
+        <div class="snake-frame">
+          <img src="assets/orm-svartvit.png" alt="Svartvit bild på orm">
+        </div>
+        <div class="snake-copy">
+          <p class="eyebrow">ESTETIK &amp; KONTRAST</p>
+          <h2>Rå skärpa som står ut i flödet.</h2>
+          <p>Från lågflygande drönarklipp runt bil till svartvita närbilder – samma kompromisslösa blick oavsett om det är en kampanj eller en landningssida.</p>
+          <a class="btn btn-ghost" href="#formular">Boka ett platsbesök</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="formular">
+      <div class="form-wrap reveal">
+        <p class="eyebrow">KONTAKTFORMULÄR</p>
+        <h2>Berätta kort vad du vill göra</h2>
+        <p class="lead-sm">Fyll i fälten nedan så öppnas ditt mejl till <strong>eskil.larssonlindgren@gmail.com</strong> med rätt kategori ifylld.</p>
+
+        <form class="lead-form" id="contactForm">
+          <div class="field-grid">
+            <label>
+              Namn eller företag
+              <input type="text" name="namn" required placeholder="Ditt namn / bolag">
+            </label>
+            <label>
+              E-post eller Instagram-handle
+              <input type="text" name="kontakt" required placeholder="namn@foretag.se eller @konto">
+            </label>
+          </div>
+          <label>
+            Kategori
+            <select name="kategori" id="kategoriSelect">
+              <option value="Foto/video">Foto/video</option>
+              <option value="Sociala Medier">Sociala Medier</option>
+              <option value="Websidor">Websidor</option>
+            </select>
+          </label>
+          <label>
+            Kort beskrivning
+            <textarea name="meddelande" rows="4" placeholder="Vad vill du filma, posta eller bygga?"></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Skicka förfrågan</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>AE Fotografik</span>
+    <a href="mailto:eskil.larssonlindgren@gmail.com">eskil.larssonlindgren@gmail.com</a>
+  </footer>
+
+  <script>
+    // Klickbara kategorier (accordion)
+    document.querySelectorAll(".acc-trigger").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const item = btn.closest(".acc-item");
+        const isOpen = item.classList.toggle("is-open");
+        btn.setAttribute("aria-expanded", String(isOpen));
+        btn.querySelector(".acc-state").textContent = isOpen ? "Dölj" : "Visa";
+      });
+    });
+
+    // Förifyll kategori i formuläret
+    const select = document.getElementById("kategoriSelect");
+    document.querySelectorAll(".select-service").forEach((link) => {
+      link.addEventListener("click", () => {
+        const val = link.dataset.value;
+        if (val && select) select.value = val;
+      });
+    });
+
+    // Scroll-reveal
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+    document.querySelectorAll(".reveal").forEach((el) => observer.observe(el));
+
+    // Mailto-routing till eskil.larssonlindgren@gmail.com
+    document.getElementById("contactForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const data = new FormData(e.target);
+      const subject = encodeURIComponent(`AE Fotografik – ${data.get("kategori")}`);
+      const body = encodeURIComponent(
+        `Namn/företag: ${data.get("namn")}\nKontakt: ${data.get("kontakt")}\nKategori: ${data.get("kategori")}\n\n${data.get("meddelande") || ""}`
+      );
+      window.location.href = `mailto:eskil.larssonlindgren@gmail.com?subject=${subject}&body=${body}`;
+    });
+  </script>
+</body>
+</html>
